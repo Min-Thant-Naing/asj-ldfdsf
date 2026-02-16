@@ -1,0 +1,5 @@
+{
+  "name": "Trading Precision Tool",
+  "description": "A comprehensive trading utility for lot size calculation, economic news tracking, P&L journaling, and personal notes.",
+  "requestFramePermissions": []
+}
